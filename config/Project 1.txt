@@ -1,0 +1,8 @@
+PLAN
+3 VLANS for 3 different departments with 4 people each.
+They shouldn't communicate with one another.
+
+DEVICES
+Cisco 1941 router
+Cisco 2960 switch
+End devices 4 laptops each per department.
